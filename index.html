@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="《道德经》八十一章白话图文版：原文、白话、生活例子与意象插图。">
+  <title>道德经 · 白话图文版</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <img src="tao-cover.png" alt="水墨群山间，一条河流蜿蜒向远方">
+    <div class="hero-copy">
+      <p class="eyebrow">八十一章 · 原文与今读</p>
+      <h1>道德经</h1>
+      <p class="subtitle">白话图文版</p>
+      <p class="lead">不急着解释世界，先安静地看它如何运行。</p>
+      <a class="start" href="#reader">开始阅读</a>
+    </div>
+  </header>
+
+  <main id="reader">
+    <aside class="catalog" aria-label="章节目录">
+      <div class="catalog-head">
+        <p>目录</p>
+        <button id="theme-toggle" type="button" aria-label="切换明暗主题">◐</button>
+      </div>
+      <label class="search"><span>⌕</span><input id="search" type="search" placeholder="搜索章节或关键词"></label>
+      <nav id="chapter-list"></nav>
+    </aside>
+
+    <article id="chapter" class="chapter" aria-live="polite"></article>
+  </main>
+
+  <footer>
+    <p>底本参考王弼通行本。白话与例子是面向日常阅读的解释，并非唯一解。</p>
+    <p><a href="https://zh.wikisource.org/wiki/道德經_(王弼本)">原文来源：维基文库</a></p>
+  </footer>
+  <script src="chapters.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
